@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files (optional - uncomment if you don't want to commit large model files)
+# *.h5
+# *.keras
+# *.pb
+# *.ckpt
+
+# Results (optional - uncomment if you don't want to commit generated results)
+# results/
+
+# Dataset (uncomment if dataset is too large for GitHub)
+# Dataset/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Logs
+*.log
+logs/
+

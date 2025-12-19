@@ -1,0 +1,4 @@
+Accuracy: 1.0
+Precision (macro): 1.0
+Recall (macro): 1.0
+AUC-OVR: 1.0
